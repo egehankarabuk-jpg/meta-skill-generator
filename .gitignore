@@ -1,0 +1,26 @@
+# Git ile ilgili ayrılmış dosyalar
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Dizüstü ortamlar
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OpenCode yerel ayarları
+.opencode/*.jsonc
+
+# Günlükler
+*.log
+npm-debug.log*
